@@ -9,8 +9,8 @@
 
 
 # Manual de usuario
-## 1. Funciones
-## 2. Estructura
+## 1. [Funciones](https://github.com/dhrax/TFG/wiki/Funciones)
+## 2. [Estructura](https://github.com/dhrax/TFG/wiki/Estructura)
 > * ### Menu Principal
 > * ### Conectar Dispositivos
 > * ### Elegir Personaje
