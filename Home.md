@@ -1,4 +1,4 @@
-# The Last Spaceship Standing
+# Last Spaceship Standing
 * Shooter multijugador 2D en Android utilizando LIBGDX, Bluetooth y Firebase.
 
 ***
