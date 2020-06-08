@@ -1,3 +1,3 @@
-- [[Página principal]]
+- [[Home]]
     - [[Funciones]]
     - [[Estructura]]
