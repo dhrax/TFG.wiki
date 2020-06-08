@@ -1,3 +1,3 @@
-Funciones
-* The Last Spaceship Standing tiene como objetivo que te entretengas jugando con tus amigos de una forma sencilla. Este juego está basado en un juego de Android llamado DUAL y los principios son los mismos, disparar a la nave de tu amigo hasta que uno de los dos muera.<br>
-* Cada uno de los personajes ha sido diseñado para que puedas experientar nuevas formas de diversión en cada partida.
+# Funciones
+* ## The Last Spaceship Standing tiene como objetivo que te entretengas jugando con tus amigos de una forma sencilla. Este juego está basado en un juego de Android llamado DUAL y los principios son los mismos, disparar a la nave de tu amigo hasta que uno de los dos muera.<br>
+* ## Cada uno de los personajes ha sido diseñado para que puedas experientar nuevas formas de diversión en cada partida.
